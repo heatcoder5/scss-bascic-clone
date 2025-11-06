@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: "Helvetica Neue", sans-serif;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  gap: 10px;
+}
+main section {
+  height: 100%;
+  flex-grow: 1;
+  background-size: cover;
+  background-position: center;
+  transition: all 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+  cursor: pointer;
+}
+main section:hover {
+  flex-grow: 3;
+}
+main section:nth-child(1) {
+  background-image: url(./iron-img.png);
+}
+main section:nth-child(2) {
+  background-image: url(./loki_man.jpg);
+}
+main section:nth-child(3) {
+  background-image: url(./thor_poster.jpg);
+}
+main section:nth-child(4) {
+  background-image: url(./doctor_doom_poster.jpg);
+}
+main section:nth-child(5) {
+  background-image: url(./deadpool_poster.jpg);
+}/*# sourceMappingURL=style.css.map */
